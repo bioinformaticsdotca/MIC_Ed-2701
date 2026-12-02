@@ -1,0 +1,3 @@
+# Course materials
+
+Lecture recordings, slide decks, practical lessons, datasets, and software instructions for the Edmonton 2027 workshop are being prepared. This page will be updated when those materials are ready.

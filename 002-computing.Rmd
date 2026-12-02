@@ -2,8 +2,8 @@
 
 #### Course data downloads
 
-Course data links will be posted here when the Edmonton files are ready. The datasets and paths used in the 2026 Guelph materials may change for this offering.
+Course datasets and download links will be added when the Edmonton files are ready.
 
 #### Compute setup
 
-Instructions for accessing the 2027 workshop compute environment will be added before the workshop. Do not use old workshop hostnames, credentials, or cloud instance instructions.
+Instructions for accessing the 2027 workshop compute environment will be added before the workshop. Do not use unconfirmed hostnames, credentials, or cloud instance instructions.

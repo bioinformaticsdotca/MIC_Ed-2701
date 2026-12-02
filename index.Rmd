@@ -14,8 +14,6 @@ github-repo: bioinformaticsdotca/MIC_Ed-2701
 favicon: img/favicon.ico
 ---
 
-# (PART) Introduction {-}
-
 # Workshop information
 
 Welcome to the 2027 Canadian Bioinformatics Workshop on microbiome analysis, offered with the Climate-Smart Data Collaboration Centre (CS-DCC). This four-day, in-person workshop takes place in Edmonton, Alberta, from **January 19–22, 2027**.
@@ -33,13 +31,11 @@ Participants will gain practical experience to:
 - Develop workflows for marker-gene, shotgun metagenomic, and metatranscriptomic sequence data.
 - Apply appropriate statistics for rigorous analysis.
 
-## Pre-work and computing requirements
+## Prerequisites and computing requirements
 
-Experience with UNIX and R or Python is expected. A virtual pre-session covering these prerequisites is included; its date and time have not yet been announced. Please also complete the pre-workshop tasks and readings before the workshop.
+Experience with UNIX and R or Python is expected. A virtual pre-session covering these prerequisites is included; its date and time have not yet been announced. Participants should complete the pre-workshop tasks and readings before the workshop.
 
-Bring a laptop with a recent version of Windows, macOS, or Linux, at least a 2.4 GHz CPU, 8 GB RAM, 100 GB free disk space, and a screen resolution of at least 1024 × 768. The workshop materials include [UNIX](007-Carpentries-UNIX.Rmd), [Conda](008-Carpentries-Conda.Rmd), and [R](009-Carpentries-R.Rmd) primers.
-
-Course data downloads and the compute environment instructions will be posted here when confirmed.
+Bring a laptop with a recent version of Windows, macOS, or Linux, at least a 2.4 GHz CPU, 8 GB RAM, 100 GB free disk space, and a screen resolution of at least 1024 × 768.
 
 ## Dates and schedule
 
@@ -48,7 +44,3 @@ The workshop runs January 19–22, 2027. The detailed daily schedule and venue i
 ## Class photo
 
 A class photo will be added after the workshop.
-
-# Learning modules {-}
-
-The module materials below are adapted from the 2026 Guelph workshop. Module activities, datasets, software versions, and computing instructions are being prepared for the Edmonton offering; please check the course setup page for updates before running commands.
