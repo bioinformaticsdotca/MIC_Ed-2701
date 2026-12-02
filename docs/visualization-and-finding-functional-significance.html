@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>6 | Visualization and finding functional significance | (2027) CBW/CS-DCC Microbiome Analysis: Edmonton, AB</title>
+  <meta name="description" content="Workshop website for the 2027 CBW/CS-DCC Microbiome Analysis workshop in Edmonton, Alberta." />
+  <meta name="generator" content="bookdown 0.47 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="6 | Visualization and finding functional significance | (2027) CBW/CS-DCC Microbiome Analysis: Edmonton, AB" />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="https://bioinformaticsdotca.github.io/MIC_Ed-2701/img/bioinformatics_logo.png" />
+  <meta property="og:description" content="Workshop website for the 2027 CBW/CS-DCC Microbiome Analysis workshop in Edmonton, Alberta." />
+  <meta name="github-repo" content="bioinformaticsdotca/MIC_Ed-2701" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="6 | Visualization and finding functional significance | (2027) CBW/CS-DCC Microbiome Analysis: Edmonton, AB" />
+  
+  <meta name="twitter:description" content="Workshop website for the 2027 CBW/CS-DCC Microbiome Analysis workshop in Edmonton, Alberta." />
+  <meta name="twitter:image" content="https://bioinformaticsdotca.github.io/MIC_Ed-2701/img/bioinformatics_logo.png" />
+
+<meta name="author" content="Faculty: Robyn Wright, Jacob Nearing" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+<link rel="prev" href="assigning-functions.html"/>
+
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "(2027) CBW/CS-DCC Microbiome Analysis: Edmonton, AB",
+  "description": "Course materials for the four-day Canadian Bioinformatics Workshop on microbiome analysis, January 19–22, 2027, in Edmonton, Alberta.",
+  "url": "https://bioinformaticsdotca.github.io/MIC_Ed-2701/",
+  "provider": {"@type": "Organization", "name": "Canadian Bioinformatics Workshops"},
+  "inLanguage": "en",
+  "timeRequired": "P4D",
+  "courseMode": "onsite",
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-22",
+    "location": {"@type": "Place", "address": {"addressLocality": "Edmonton", "addressRegion": "Alberta", "addressCountry": "Canada"}}
+  }
+}
+</script>
+
+
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<a href="https://bioinformaticsdotca.github.io/">
+ <img src="img/bioinformatics_logo.png" width="90%" alt="bioinformatics.ca logo" style="display:block; margin-left:auto; margin-right:auto; margin-top:15px;">
+ </a>
+<li><center><strong><a href="./"><br>Microbiome Analysis<br>Edmonton 2027<br><br></a></strong></center></li>
+
+<li class="divider"></li>
+<li class="part"><span><b>I Introduction</b></span></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Workshop information</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-the-workshop"><i class="fa fa-check"></i>About the workshop</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#pre-work-and-computing-requirements"><i class="fa fa-check"></i>Pre-work and computing requirements</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#dates-and-schedule"><i class="fa fa-check"></i>Dates and schedule</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#class-photo"><i class="fa fa-check"></i>Class photo</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="learning-modules.html"><a href="learning-modules.html"><i class="fa fa-check"></i>Learning modules</a></li>
+<li class="chapter" data-level="" data-path="meet-your-faculty.html"><a href="meet-your-faculty.html"><i class="fa fa-check"></i>Meet your faculty</a></li>
+<li class="chapter" data-level="" data-path="course-dates-and-schedule.html"><a href="course-dates-and-schedule.html"><i class="fa fa-check"></i>Course dates and schedule</a></li>
+<li class="chapter" data-level="" data-path="data-and-compute-setup.html"><a href="data-and-compute-setup.html"><i class="fa fa-check"></i>Data and compute setup</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html"><i class="fa fa-check"></i>UNIX and command line</a>
+<ul>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#introduction-to-the-command-line"><i class="fa fa-check"></i>Introduction to the command line</a>
+<ul>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#exercise-exploring-the-filesystem"><i class="fa fa-check"></i>Exercise: Exploring the filesystem</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#file-manipulation"><i class="fa fa-check"></i>3. File manipulation</a>
+<ul>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#exercise-reading-text-files"><i class="fa fa-check"></i>Exercise: Reading text files</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#exercise-editing-text-files"><i class="fa fa-check"></i>Exercise: Editing text files</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#reference-material"><i class="fa fa-check"></i>Reference material</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#searching-and-sorting-through-files"><i class="fa fa-check"></i>4. Searching and sorting through files</a>
+<ul>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#setup"><i class="fa fa-check"></i>Setup</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#data-exploration"><i class="fa fa-check"></i>Data Exploration</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#sorting"><i class="fa fa-check"></i>Sorting</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#what-does-mean"><i class="fa fa-check"></i>What Does &gt;&gt; Mean?</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#running-commands-together"><i class="fa fa-check"></i>Running Commands Together</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#piping-commands-together"><i class="fa fa-check"></i>Piping Commands Together</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#pipe-reading-comprehension"><i class="fa fa-check"></i>Pipe Reading Comprehension</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#pipe-construction"><i class="fa fa-check"></i>Pipe Construction</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#which-pipe"><i class="fa fa-check"></i>Which Pipe?</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#checking-files"><i class="fa fa-check"></i>Checking Files</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#wildcard-expressions"><i class="fa fa-check"></i>Wildcard Expressions</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#key-points"><i class="fa fa-check"></i>Key Points</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#putting-it-all-together"><i class="fa fa-check"></i>5. Putting it all together</a>
+<ul>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#writing-your-first-script"><i class="fa fa-check"></i>Writing your first script</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#awk"><i class="fa fa-check"></i>Awk</a></li>
+<li class="chapter" data-level="" data-path="unix-and-command-line.html"><a href="unix-and-command-line.html#key-points-1"><i class="fa fa-check"></i>Key Points</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html"><i class="fa fa-check"></i>Conda</a>
+<ul>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#getting-started-with-conda"><i class="fa fa-check"></i>Getting Started with Conda</a>
+<ul>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#packages-and-environment"><i class="fa fa-check"></i>Packages and Environment</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#modules-packages-libraries"><i class="fa fa-check"></i>Modules, packages, libraries</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#dependencies"><i class="fa fa-check"></i>Dependencies</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#environments"><i class="fa fa-check"></i>Environments</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#environment-management-systems-for-python"><i class="fa fa-check"></i>Environment management systems for Python</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#package-management"><i class="fa fa-check"></i>Package Management</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#conda-1"><i class="fa fa-check"></i>Conda</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#why-use-conda"><i class="fa fa-check"></i>Why use Conda?</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#key-points-2"><i class="fa fa-check"></i>Key Points</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#working-with-environments"><i class="fa fa-check"></i>Working with Environments</a>
+<ul>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#workspace-for-conda-environments"><i class="fa fa-check"></i>Workspace for Conda environments</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#creating-a-conda-environment"><i class="fa fa-check"></i>Creating a conda environment</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#activating-a-conda-environment"><i class="fa fa-check"></i>Activating a Conda environment</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#installing-a-package-in-a-conda-environment"><i class="fa fa-check"></i>Installing a package in a Conda environment</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#using-software-from-within-a-conda-environment"><i class="fa fa-check"></i>Using software from within a Conda environment</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#activity"><i class="fa fa-check"></i>Activity</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#how-to-find-environments-that-exist-in-my-machine"><i class="fa fa-check"></i>How to find environments that exist in my machine</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#how-to-find-out-packages-installed-in-an-environment"><i class="fa fa-check"></i>How to find out packages installed in an environment</a></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#how-to-delete-an-environment"><i class="fa fa-check"></i>How to delete an environment</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#sharing-environments"><i class="fa fa-check"></i>Sharing environments</a>
+<ul>
+<li class="chapter" data-level="" data-path="conda.html"><a href="conda.html#how-do-i-share-my-enviroment-with-others"><i class="fa fa-check"></i>How do I share my enviroment with others?</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html"><i class="fa fa-check"></i>R</a>
+<ul>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#introduction-to-rrstudio"><i class="fa fa-check"></i>Introduction to R/RStudio</a>
+<ul>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#loging-in-to-rstudio-via-the-aws-instance"><i class="fa fa-check"></i>Loging in to RStudio via the AWS instance</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#rstudio-default-interface"><i class="fa fa-check"></i>RStudio default interface</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#using-r-as-a-calculator"><i class="fa fa-check"></i>Using R as a calculator</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#mathematical-functions"><i class="fa fa-check"></i>Mathematical functions</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#variables-and-assignment"><i class="fa fa-check"></i>Variables and assignment</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#r-packages"><i class="fa fa-check"></i>R packages</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#seeking-help-with-r"><i class="fa fa-check"></i>Seeking Help with R</a>
+<ul>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#reading-help-files"><i class="fa fa-check"></i>Reading Help Files</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#data-objects"><i class="fa fa-check"></i>Data Objects</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#special-operators"><i class="fa fa-check"></i>Special Operators</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#getting-help-with-packages"><i class="fa fa-check"></i>Getting Help with Packages</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#when-you-remember-part-of-the-function-name"><i class="fa fa-check"></i>When You Remember Part of the Function Name</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#when-you-have-no-idea-where-to-begin"><i class="fa fa-check"></i>When You Have No Idea Where to Begin</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#other-ways-to-get-help"><i class="fa fa-check"></i>Other Ways to Get Help</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#resources"><i class="fa fa-check"></i>Resources</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#data-structures-data-types-and-data-frames"><i class="fa fa-check"></i>Data Structures, Data Types and Data frames</a>
+<ul>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#data-types"><i class="fa fa-check"></i>Data Types</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#manipulating-data-frames"><i class="fa fa-check"></i>Manipulating data frames</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#reading-and-writing-data-frames"><i class="fa fa-check"></i>Reading and Writing Data Frames</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#creating-plots-with-ggplot2"><i class="fa fa-check"></i>Creating Plots with ggplot2</a>
+<ul>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#building-a-ggplot"><i class="fa fa-check"></i>Building a ggplot</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#changing-point-aethetics"><i class="fa fa-check"></i>Changing point aethetics</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#mapping-aesthetics-to-variables"><i class="fa fa-check"></i>Mapping aesthetics to variables</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#adding-labels-and-themes"><i class="fa fa-check"></i>Adding labels and themes</a></li>
+<li class="chapter" data-level="" data-path="r.html"><a href="r.html#saving-a-ggplot"><i class="fa fa-check"></i>Saving a ggplot</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html"><i class="fa fa-check"></i>1 | Marker Gene Profiling</a>
+<ul>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#lecture"><i class="fa fa-check"></i>Lecture</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#lab"><i class="fa fa-check"></i>Lab</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#introduction"><i class="fa fa-check"></i>Introduction</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#reminder-on-logging-into-the-server"><i class="fa fa-check"></i>Reminder on logging into the server</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s"><i class="fa fa-check"></i>1. 16S</a>
+<ul>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-first-steps"><i class="fa fa-check"></i>1.1. 16S First steps</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#trim-primers-with-cutadapt"><i class="fa fa-check"></i>1.1.6. Trim primers with cutadapt</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-denoising-the-reads-into-amplicon-sequence-variants"><i class="fa fa-check"></i>1.2. 16S Denoising the reads into amplicon sequence variants</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-assign-taxonomy-to-asvs"><i class="fa fa-check"></i>1.3. 16S Assign taxonomy to ASVs</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#assess-subset-of-taxonomic-assignments-with-blast"><i class="fa fa-check"></i>1.3.2 Assess subset of taxonomic assignments with BLAST</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-filtering-resultant-table"><i class="fa fa-check"></i>1.4. 16S Filtering resultant table</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#build-tree-with-sepp-qiime-2-plugin"><i class="fa fa-check"></i>1.5. Build tree with SEPP QIIME 2 plugin</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#exporting-data-from-qiime-2-for-use-in-other-software"><i class="fa fa-check"></i>1.6. Exporting data from QIIME 2 for use in other software</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-answers"><i class="fa fa-check"></i>16S Answers</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-1"><i class="fa fa-check"></i>2. 18S</a>
+<ul>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-first-steps-1"><i class="fa fa-check"></i>2.1. 18S First steps</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#trim-primers-with-cutadapt-1"><i class="fa fa-check"></i>2.1.6. Trim primers with cutadapt</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-denoising-the-reads-into-amplicon-sequence-variants-1"><i class="fa fa-check"></i>2.2. 18S Denoising the reads into amplicon sequence variants</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-assign-taxonomy-to-asvs-1"><i class="fa fa-check"></i>2.3. 18S Assign taxonomy to ASVs</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#assess-subset-of-taxonomic-assignments-with-blast-1"><i class="fa fa-check"></i>2.3.2 Assess subset of taxonomic assignments with BLAST</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-filtering-resultant-table-1"><i class="fa fa-check"></i>2.4. 18S Filtering resultant table</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#build-a-tree"><i class="fa fa-check"></i>2.5. Build a tree</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#exporting-data-from-qiime-2-for-use-in-other-software-1"><i class="fa fa-check"></i>2.6. Exporting data from QIIME 2 for use in other software</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#s-answers-1"><i class="fa fa-check"></i>18S Answers</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#its"><i class="fa fa-check"></i>3. ITS</a>
+<ul>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#its-first-steps"><i class="fa fa-check"></i>2.1. ITS First steps</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#trim-primers-with-cutadapt-2"><i class="fa fa-check"></i>2.1.6. Trim primers with cutadapt</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#its-denoising-the-reads-into-amplicon-sequence-variants"><i class="fa fa-check"></i>2.2. ITS Denoising the reads into amplicon sequence variants</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#its-assign-taxonomy-to-asvs"><i class="fa fa-check"></i>2.3. ITS Assign taxonomy to ASVs</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#assess-subset-of-taxonomic-assignments-with-blast-2"><i class="fa fa-check"></i>2.3.2 Assess subset of taxonomic assignments with BLAST</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#its-filtering-resultant-table"><i class="fa fa-check"></i>2.4. ITS Filtering resultant table</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#build-a-tree-1"><i class="fa fa-check"></i>2.5. Build a tree</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#exporting-data-from-qiime-2-for-use-in-other-software-2"><i class="fa fa-check"></i>2.6. Exporting data from QIIME 2 for use in other software</a></li>
+<li class="chapter" data-level="" data-path="marker-gene-profiling.html"><a href="marker-gene-profiling.html#its-answers"><i class="fa fa-check"></i>ITS Answers</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html"><i class="fa fa-check"></i>2 | Microbiome ecology, statistics, and visualization</a>
+<ul>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#lecture-1"><i class="fa fa-check"></i>Lecture</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#lab-1"><i class="fa fa-check"></i>Lab</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#setup-1"><i class="fa fa-check"></i>Setup</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#loading-the-data"><i class="fa fa-check"></i>Loading the Data</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#alpha-diversity"><i class="fa fa-check"></i>Alpha Diversity</a>
+<ul>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#rarefaction"><i class="fa fa-check"></i>Rarefaction</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#testing-for-differences-in-alpha-diversity"><i class="fa fa-check"></i>Testing for differences in alpha diversity</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#beta-diversity"><i class="fa fa-check"></i>Beta Diversity</a>
+<ul>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#calculating-distance-and-dissimilarity-metrics"><i class="fa fa-check"></i>Calculating Distance and Dissimilarity Metrics</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#jaccard-distance"><i class="fa fa-check"></i>Jaccard Distance</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#principal-coordinates-analysis"><i class="fa fa-check"></i>Principal Coordinates Analysis</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#permanova"><i class="fa fa-check"></i>PERMANOVA</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#braycurtis-dissimilarity"><i class="fa fa-check"></i>Bray–Curtis Dissimilarity</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#weighted-unifrac-distance"><i class="fa fa-check"></i>Weighted UniFrac Distance</a></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#differential-abundance-testing-with-maaslin3"><i class="fa fa-check"></i>Differential Abundance Testing with MaAsLin3</a>
+<ul>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#explanation-of-maaslin3-outputs"><i class="fa fa-check"></i>Explanation of MaAsLin3 Outputs</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#if-there-is-time"><i class="fa fa-check"></i>If There Is Time</a>
+<ul>
+<li class="chapter" data-level="" data-path="microbiome-ecology-statistics-and-visualization.html"><a href="microbiome-ecology-statistics-and-visualization.html#collapsing-tables-by-taxa"><i class="fa fa-check"></i>Collapsing Tables by Taxa</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html"><i class="fa fa-check"></i>3 | Intro to metagenomics and read-based profiling</a>
+<ul>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#lecture-2"><i class="fa fa-check"></i>Lecture</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#lab-2"><i class="fa fa-check"></i>Lab</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#overview"><i class="fa fa-check"></i>Overview</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#about-the-samples"><i class="fa fa-check"></i>About the samples</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#initial-setup-for-this-module"><i class="fa fa-check"></i>3.1. Initial setup for this module</a>
+<ul>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#tmux---keeping-your-commands-running-when-youre-not-logged-into-the-server"><i class="fa fa-check"></i>tmux - keeping your commands running when you’re not logged into the server</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#a-crash-course-in-gnu-parallel"><i class="fa fa-check"></i>A Crash Course in GNU Parallel</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#get-the-files"><i class="fa fa-check"></i>Get the files</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#filtering-with-kneaddata"><i class="fa fa-check"></i>3.2. Filtering with KneadData</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#generating-taxonomic-profiles-with-kraken-2"><i class="fa fa-check"></i>3.3. Generating taxonomic profiles with Kraken 2</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#confirmation-of-taxonomic-annotations-with-gecocheck"><i class="fa fa-check"></i>3.4. Confirmation of taxonomic annotations with GeCoCheck</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#annotation-with-metaphlan"><i class="fa fa-check"></i>3.5. Annotation with MetaPhlAn</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#visualisation-of-kraken-results-in-r"><i class="fa fa-check"></i>3.6. Visualisation of Kraken results in R</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#visualisation-of-metaphlan-results-in-r"><i class="fa fa-check"></i>3.7. Visualisation of MetaPhlAn results in R</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#preparing-for-module-4"><i class="fa fa-check"></i>4.1. Preparing for module 4</a></li>
+<li class="chapter" data-level="" data-path="intro-to-metagenomics-and-read-based-profiling.html"><a href="intro-to-metagenomics-and-read-based-profiling.html#answers"><i class="fa fa-check"></i>Answers</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html"><i class="fa fa-check"></i>4 | Metagenomic Assembly and Binning</a>
+<ul>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#lecture-3"><i class="fa fa-check"></i>Lecture</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#lab-3"><i class="fa fa-check"></i>Lab</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#overview-1"><i class="fa fa-check"></i>Overview</a>
+<ul>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#anvio"><i class="fa fa-check"></i>Anvi’o</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#initial-setup"><i class="fa fa-check"></i>4.1. Initial setup</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#assembly-of-raw-reads-with-megahit"><i class="fa fa-check"></i>4.2. Assembly of raw reads with MEGAHIT</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#make-an-anvio-contigs-databases"><i class="fa fa-check"></i>4.3. Make an Anvi’o contigs databases</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#run-hmms-to-identify-single-copy-genes"><i class="fa fa-check"></i>4.4. Run HMMs to identify single copy genes</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#identify-taxonomy-of-single-copy-genes"><i class="fa fa-check"></i>4.5. Identify taxonomy of single-copy genes</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#map-samples-onto-contigs-with-bowtie2"><i class="fa fa-check"></i>4.6. Map samples onto contigs with Bowtie2</a>
+<ul>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#add-coverage-and-detection-statistics-to-the-anvio-profile"><i class="fa fa-check"></i>Add coverage and detection statistics to the Anvi’o profile</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#merge-sample-profiles"><i class="fa fa-check"></i>Merge sample profiles</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#cluster-contigs-into-bins"><i class="fa fa-check"></i>4.7. Cluster contigs into bins</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#interactive-viewing-of-bins"><i class="fa fa-check"></i>4.8. Interactive viewing of bins</a>
+<ul>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#if-you-are-using-putty"><i class="fa fa-check"></i>If you are using Putty</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#in-the-browser-anvio-page"><i class="fa fa-check"></i>In the browser Anvi’o page</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#running-the-other-binning-algorithms"><i class="fa fa-check"></i>4.9. Running the other binning algorithms</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#combining-the-clustering-results-with-das-tool"><i class="fa fa-check"></i>4.10. Combining the clustering results with DAS Tool</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#run-gtdb-tk"><i class="fa fa-check"></i>4.11. Run GTDB-tk</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#visualise-our-mags"><i class="fa fa-check"></i>4.12. Visualise our MAGs</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#run-checkm"><i class="fa fa-check"></i>4.13. Run CheckM</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#extras"><i class="fa fa-check"></i>Extras</a></li>
+<li class="chapter" data-level="" data-path="metagenomic-assembly-and-binning.html"><a href="metagenomic-assembly-and-binning.html#answers-1"><i class="fa fa-check"></i>Answers</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html"><i class="fa fa-check"></i>5 | Assigning Functions</a>
+<ul>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#lecture-4"><i class="fa fa-check"></i>Lecture</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#lab-4"><i class="fa fa-check"></i>Lab</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#overview-2"><i class="fa fa-check"></i>Overview</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#functional-annotation-of-mags-using-anvio-ncbi-cogs"><i class="fa fa-check"></i>5.1. Functional annotation of MAGs using Anvi’o NCBI COGs</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#amr-annotation-of-mags-with-card-rgi"><i class="fa fa-check"></i>5.2. AMR annotation of MAGs with CARD RGI</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#visualisation-of-mag-functional-annotations"><i class="fa fa-check"></i>5.3. Visualisation of MAG functional annotations</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#mmseqs-initial-setup"><i class="fa fa-check"></i>5.4. MMSeqs initial setup</a>
+<ul>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#mmseqs"><i class="fa fa-check"></i>MMSeqs</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#humann"><i class="fa fa-check"></i>HUMAnN</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#mmseqs-setup"><i class="fa fa-check"></i>MMSeqs setup</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#run-mmseqs"><i class="fa fa-check"></i>5.5. Run MMSeqs</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#get-mmseqs-top-hits"><i class="fa fa-check"></i>5.6. Get MMSeqs top hits</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#combine-kraken-taxonomy-and-mmseqs-functions"><i class="fa fa-check"></i>5.7. Combine Kraken taxonomy and MMSeqs functions</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#visualise-mmseqs-and-kraken-in-jarrvis"><i class="fa fa-check"></i>5.8. Visualise MMSeqs and Kraken in JarrVis</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#general-functional-annotation-of-mag-fasta-files-using-bakta"><i class="fa fa-check"></i>5.9. General functional annotation of MAG fasta files using Bakta</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#extras-1"><i class="fa fa-check"></i>Extras</a></li>
+<li class="chapter" data-level="" data-path="assigning-functions.html"><a href="assigning-functions.html#answers-2"><i class="fa fa-check"></i>Answers</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html"><i class="fa fa-check"></i>6 | Visualization and finding functional significance</a>
+<ul>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#lecture-5"><i class="fa fa-check"></i>Lecture</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#lab-5"><i class="fa fa-check"></i>Lab</a>
+<ul>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#data-loading"><i class="fa fa-check"></i>Data loading</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#libraries-we-will-use"><i class="fa fa-check"></i>Libraries we will use:</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#metatranscriptomic-data-mtx"><i class="fa fa-check"></i>Metatranscriptomic data (MTX)</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#metagenomic-data-mgx"><i class="fa fa-check"></i>Metagenomic data (MGX)</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#metadata"><i class="fa fa-check"></i>Metadata</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#advanced-modeling-with-maaslin-3"><i class="fa fa-check"></i>Advanced Modeling with MaAsLin 3</a>
+<ul>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#using-formulas-in-r"><i class="fa fa-check"></i>Using formulas in R</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#running-maaslin-3-with-both-fixed-effects-and-random-effects"><i class="fa fa-check"></i>Running MaAsLin 3 with both fixed effects and random effects</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#metatranscriptomic-analysis-with-maaslin-3"><i class="fa fa-check"></i>Metatranscriptomic analysis with MaAsLin 3</a>
+<ul>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#unadjusted-mtx-model"><i class="fa fa-check"></i>Unadjusted MTX model</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#dna-adjusted-mtx-model"><i class="fa fa-check"></i>DNA adjusted MTX model</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#supervised-learning-with-random-forests-and-caret"><i class="fa fa-check"></i>Supervised Learning with Random Forests and <code>caret</code></a>
+<ul>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#data-splitting"><i class="fa fa-check"></i>Data splitting</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#training-the-model"><i class="fa fa-check"></i>Training the model</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#predicting-on-the-test-set"><i class="fa fa-check"></i>Predicting on the test set</a></li>
+<li class="chapter" data-level="" data-path="visualization-and-finding-functional-significance.html"><a href="visualization-and-finding-functional-significance.html#training-a-model-with-k-fold-cross-validation-using-caret"><i class="fa fa-check"></i>Training a model with K-fold cross validation using <code>caret</code></a></li>
+</ul></li>
+</ul></li>
+<li class="divider"></li>
+<h1 id="sponsors">Partners and supporters</h1>
+<p>Canadian Institutes of Health Research · Genome Canada · Ontario Genomics · OICR · HPC4Health · Climate-Smart Data Collaboration Centre · University of Alberta</p>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">(2027) CBW/CS-DCC Microbiome Analysis: Edmonton, AB</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="visualization-and-finding-functional-significance" class="section level1 hasAnchor">
+<h1>6 | Visualization and finding functional significance<a href="visualization-and-finding-functional-significance.html#visualization-and-finding-functional-significance" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<blockquote>
+<p><strong>Edmonton 2027 update in progress:</strong> This lesson is adapted from previous workshop materials. Data paths, software versions, and compute instructions are still being checked; use the Edmonton setup page before running course-specific commands.</p>
+</blockquote>
+<div id="lecture-5" class="section level2 hasAnchor">
+<h2>Lecture<a href="visualization-and-finding-functional-significance.html#lecture-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OjfBY0U-yO0?si=cQxX7HGTzQcV7xlf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>
+<iframe src="https://docs.google.com/presentation/d/1MiyTc9y-tnIDqm4XBKTwjDU7EhZ2RQ4s/preview" width="640" height="480" allow="autoplay">
+</iframe>
+</div>
+<div id="lab-5" class="section level2 hasAnchor">
+<h2>Lab<a href="visualization-and-finding-functional-significance.html#lab-5" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<iframe src="https://docs.google.com/presentation/d/1KcuYb3uL4Dcs0B5T1orxIf9yggF0gsDD/preview" width="640" height="480" allow="autoplay">
+</iframe>
+<p>In this lab, we will build on the concepts introduced in the Module 6 lecture to further explore differential abundance testing with MaAsLin3. In particular, we will learn how to incorporate covariates and random effects into our models to account for potential confounding factors and repeated or correlated measurements. We will also examine how MaAsLin3 can be applied to metatranscriptomic data to explore differential expression or differential abundance.</p>
+<p>In the second part of the lab, we will introduce the basic concepts of supervised machine learning in R using random forest models. We will begin by exploring how to divide data into training and testing sets, then compare this approach with k-fold cross-validation using the <code>caret</code> package. These exercises will provide a foundation for evaluating model performance and applying machine-learning methods to microbiome data.</p>
+<p><strong>Authors:</strong> Jacob T. Nearing<br></p>
+<div id="data-loading" class="section level3 hasAnchor">
+<h3>Data loading<a href="visualization-and-finding-functional-significance.html#data-loading" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>In this tutorial we will use data from the Human Microbiome Project 2 already processed with HUMAnN 4.0. The main data components include pathway abundances at the DNA and RNA level, and sample metadata. This data has already been place in the student instances in CourseData.</p>
+<p>However, many of these MaAsLin3 models will take a while to run (15 minutes) so before we start the lab we will go ahead and download the results of them into our directory. You can then decided based on your own timing whether you run the model yourself or not!</p>
+<p><strong>Note this code chunck below should be done in your terminal/command line</strong></p>
+<pre><code>cd ~/workspace
+mkdir Module6
+
+cd Module6
+
+#download dna pathway results using wget
+wget https://kronos.pharmacology.dal.ca:8080/public_files/MH2/tutorial/visualisation_functional_significance/maaslin3_pathway_DNA.tar.gz
+#untar them
+tar -xvf maaslin3_pathway_DNA.tar.gz
+
+#download RNA pathway results
+wget https://kronos.pharmacology.dal.ca:8080/public_files/MH2/tutorial/visualisation_functional_significance/maaslin3_pathway_raw_RNA.tar.gz
+#untar them
+tar -xvf maaslin3_pathway_raw_RNA.tar.gz
+
+#download pathway expression results
+wget https://kronos.pharmacology.dal.ca:8080/public_files/MH2/tutorial/visualisation_functional_significance/maaslin3_pathway_expression_RNA.tar.gz
+#untar them
+tar -xvf maaslin3_pathway_expression_RNA.tar.gz</code></pre>
+<p>After you are done this step the rest of this tutorial will proceed in <strong>R</strong>.</p>
+</div>
+<div id="libraries-we-will-use" class="section level3 hasAnchor">
+<h3>Libraries we will use:<a href="visualization-and-finding-functional-significance.html#libraries-we-will-use" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ul>
+<li><p><strong><code>ggplot2</code></strong><br />
+A data visualization package based on the <em>Grammar of Graphics</em>. It allows you to create customizable and publication-quality plots, including scatterplots, boxplots, bar charts, and faceted visualizations.</p></li>
+<li><p><strong><code>dplyr</code></strong><br />
+A data manipulation package that provides functions for filtering, selecting, arranging, summarizing, and transforming data frames.</p></li>
+<li><p><strong><code>maaslin3</code></strong><br />
+A statistical modeling package for microbiome and other high-dimensional biological data. It can be used to identify differentially abundant or differentially expressed features while accounting for covariates, random effects, and other study-design factors.</p></li>
+<li><p><strong><code>caret</code></strong><br />
+A machine-learning framework that provides tools for data preprocessing, model training, parameter tuning, performance evaluation, and cross-validation.</p></li>
+<li><p><strong><code>randomForest</code></strong><br />
+An R package for fitting random forest models for classification. Random forests combine multiple decision trees to make predictions and evaluate the importance of predictor variables.</p></li>
+</ul>
+<pre><code>library(ggplot2)
+library(dplyr)
+library(maaslin3)
+library(caret)
+library(randomForest)</code></pre>
+</div>
+<div id="metatranscriptomic-data-mtx" class="section level3 hasAnchor">
+<h3>Metatranscriptomic data (MTX)<a href="visualization-and-finding-functional-significance.html#metatranscriptomic-data-mtx" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<pre><code>#load MTX profiles
+MTX_pathways &lt;- read.table(&quot;../CourseData/Module6_lab/HMP2_pwyRNA.tsv&quot;, header=T, sep=&quot;\t&quot;,
+                           check.names = F, row.names=1, stringsAsFactors = F )
+
+MTX_pathways[1:5, 1:2]</code></pre>
+<pre><code>           X1CMET2_PWY_N10_formyl_tetrahydrofolate_biosyn ANAEROFRUCAT_PWY_homolactic_fermentation
+CSM5FZ3T_P                                     0.03156540                               0.00114574
+CSM5FZ46_P                                     0.00000000                               0.00000000
+CSM5FZ4C_P                                     0.01669700                               0.00000000
+CSM5FZ4G_P                                     0.01153230                               0.00833768
+CSM5FZ4K_P                                     0.00899462                               0.01277590</code></pre>
+<p>This shows the first 5 samples along with the RNA abundances of the first two pathways.</p>
+<div class="callout-green">
+<span class="callout-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p>How might you determine the total number of pathways detected across all samples?</p>
+</div>
+</div>
+</div>
+<div id="metagenomic-data-mgx" class="section level3 hasAnchor">
+<h3>Metagenomic data (MGX)<a href="visualization-and-finding-functional-significance.html#metagenomic-data-mgx" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<pre><code>MGX_pathway &lt;- read.table(&quot;../CourseData/Module6_lab/HMP2_pwyDNA.tsv&quot;, header=T, sep=&quot;\t&quot;,
+                           check.names = F, row.names=1, stringsAsFactors = F )
+MGX_pathway[1:5, 1:2]</code></pre>
+<pre><code>         X1CMET2_PWY_N10_formyl_tetrahydrofolate_biosyn ANAEROFRUCAT_PWY_homolactic_fermentation
+CSM5FZ4M                                      0.0158099                               0.00946321
+CSM5MCUO                                      0.0101701                               0.00440300
+CSM5MCVL                                      0.0167429                               0.00611800
+CSM5MCVN                                      0.0180019                               0.00710437
+CSM5MCW6                                      0.0153125                               0.00257452</code></pre>
+<p>Above we can see that the same pathways are listed in the DNA and RNA pathway tables. This is great as we would expect
+that pathways that are expressed in a community should be encoded.</p>
+<div class="callout-green">
+<span class="callout-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p>Are there cases where this might not be the case?</p>
+</div>
+</div>
+</div>
+<div id="metadata" class="section level3 hasAnchor">
+<h3>Metadata<a href="visualization-and-finding-functional-significance.html#metadata" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<pre><code>#load metadata
+HMP2_metadata &lt;- read.table(&quot;../CourseData/Module6_lab/HMP2_metadata.tsv&quot;, sep=&quot;\t&quot;, header=T,
+                            row.names=1, stringsAsFactors = F)
+HMP2_metadata[1:5, 1:4]</code></pre>
+<pre><code>           participant_id    site_name week_num    reads
+CSM5FZ3N_P          C3001 Cedars-Sinai        0  9961743
+CSM5FZ3R_P          C3001 Cedars-Sinai        2 16456391
+CSM5FZ3T_P          C3002 Cedars-Sinai        0 10511448
+CSM5FZ3V_P          C3001 Cedars-Sinai        6 17808965
+CSM5FZ3X_P          C3002 Cedars-Sinai        2 13160893</code></pre>
+<p>Here we can see the first few metadata columns represent the participant’s ID the site where the sample was collect, the week it was collected and the number of reads in the sample after quality filtering.</p>
+<div class="callout-green">
+<span class="callout-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p>How can we see what other metadata is contained within this file?</p>
+</div>
+</div>
+<pre><code>colnames(HMP2_metadata)</code></pre>
+<pre><code> [1] &quot;participant_id&quot;  &quot;site_name&quot;       &quot;week_num&quot;        &quot;reads&quot;           &quot;diagnosis&quot;       &quot;dysbiosis_state&quot;
+ [7] &quot;antibiotics&quot;     &quot;age&quot;             &quot;sex&quot;             &quot;race&quot;            &quot;education&quot;       &quot;probiotic&quot;      
+[13] &quot;red_meat&quot;        &quot;sweets&quot;        </code></pre>
+<p>Let’s explore the diagnosis column by tabulating the number of each response.</p>
+<pre><code>table(HMP2_metadata$diagnosis)</code></pre>
+<pre><code>    CD nonIBD     UC 
+   685    405    437 </code></pre>
+<p>So we can see that we have fairly even numbers with CD being the most abundant sample type.</p>
+<div id="factors-and-levels-in-r" class="section level4 hasAnchor">
+<h4>Factors and levels in R<a href="visualization-and-finding-functional-significance.html#factors-and-levels-in-r" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>In R, a <strong>factor</strong> is a data type used to represent categorical variables, such as treatment groups, disease status, or sampling locations. Factors consist of a set of possible values called <strong>levels</strong>. When a factor is included in a linear model, R typically uses one level as the <strong>reference group</strong> and compares the remaining levels against it. By default, the reference level is usually the first level of the factor, although it can be changed explicitly using functions such as <code>relevel()</code> or by specifying the factor levels in the desired order.</p>
+<p>With this in mind, we will set <code>nonIBD</code> as the <strong>reference group</strong> for the <code>diagnosis</code> variable. MaAsLin 3 will then compare the abundance and prevalence of each feature in individuals with Crohn’s disease (<code>CD</code>) or ulcerative colitis (<code>UC</code>) to those in individuals without inflammatory bowel disease (<code>nonIBD</code>).</p>
+<pre><code>HMP2_metadata$diagnosis &lt;- factor(HMP2_metadata$diagnosis, levels=c(&quot;nonIBD&quot;, &quot;CD&quot;, &quot;UC&quot;))</code></pre>
+<p>Using <code>nonIBD</code> as the reference group makes the model coefficients easier to interpret. A positive coefficient indicates that a feature is more abundant or prevalent in the comparison group (<code>CD</code> or <code>UC</code>) than in the <code>nonIBD</code> group, whereas a negative coefficient indicates that it is less abundant or prevalent.</p>
+<p>We can do the same for the variable <code>antibiotics</code> so that the base level is <code>No</code>.</p>
+<pre><code>HMP2_metadata$antibiotics &lt;- factor(HMP2_metadata$antibiotics, levels=c(&quot;No&quot;, &quot;Yes&quot;))</code></pre>
+<div class="callout-green">
+<span class="callout-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p>With <code>No</code> being the reference group what would a positive coefficient mean? What about a negative?</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="advanced-modeling-with-maaslin-3" class="section level2 hasAnchor">
+<h2>Advanced Modeling with MaAsLin 3<a href="visualization-and-finding-functional-significance.html#advanced-modeling-with-maaslin-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<div id="using-formulas-in-r" class="section level3 hasAnchor">
+<h3>Using formulas in R<a href="visualization-and-finding-functional-significance.html#using-formulas-in-r" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Now that we have explored the metadata, we can identify several variables that could potentially confound our analysis of whether pathway abundance and prevalence are associated with diagnosis. These variables include <code>antibiotics</code>, <code>age</code>, and <code>sex</code>.</p>
+<p>To address this potential confounding, we will include these variables as covariates in the MaAsLin3 model. This allows us to estimate the association between diagnosis and pathway abundance or prevalence while accounting for differences in antibiotic use, age, and sex among participants. In other words, the model will assess whether pathway features are associated with diagnosis after adjusting for the potential effects of these additional variables.</p>
+<p>Fixed effects are separated in the MaAsLin 3 formula with a <code>+</code></p>
+<pre><code>formula = &quot; ~ age + sex + antibiotics&quot;</code></pre>
+<p><strong>However, our analysis is not complete.</strong> During our inspection of the metadata, we may have noticed that several samples were collected from the same participant. This is known as <strong>repeated sampling</strong>. Because samples from the same individual are likely to be more similar to one another than samples from different individuals, they cannot be treated as completely independent observations.</p>
+<p>We can check the number of samples from each individual using the <code>table()</code> function:</p>
+<pre><code>table(HMP2_metadata$participant_id)</code></pre>
+<pre><code>C3001 C3002 C3003 C3004 C3005 C3006 C3008 C3009 C3010 C3011 C3012 C3013 C3015 C3016 C3017 C3019 C3020 C3021 C3022 C3023 
+   16    15    10    24    12    11    13    12    14    22    14    22    23    19    23     1     1     9    21    12 
+C3024 C3028 C3029 C3030 C3032 C3033 C3034 C3035 C3036 C3037 E5001 E5002 E5003 E5004 E5008 E5009 E5013 E5019 E5022 H4001 
+    1    12     9    10    12     1    10    11     1    11    13     5     1    12     3    11    13     1     1    12 
+H4004 H4006 H4007 H4008 H4009 H4010 H4011 H4012 H4013 H4014 H4015 H4016 H4017 H4018 H4019 H4020 H4022 H4023 H4024 H4027 
+   11    22    12    23    20    13     1     1    14    12    20    14    18    12    22    23    14    21    23    10 
+H4028 H4030 H4031 H4032 H4035 H4038 H4039 H4040 H4042 H4043 H4044 H4045 M2008 M2010 M2014 M2021 M2024 M2025 M2026 M2027 
+    9    13    11    13    24    13    13    11     7     8     5    13    17     2    13     8     1    10    16    13 
+M2028 M2034 M2039 M2041 M2042 M2047 M2048 M2060 M2064 M2068 M2069 M2071 M2072 M2075 M2077 M2079 M2081 M2083 M2084 M2085 
+   18    20    14    13    23    14    10    10    20    25    25    10    24    11    14    14     1    18    23    14 
+M2086 M2091 M2097 M2103 P6005 P6009 P6010 P6012 P6013 P6014 P6016 P6017 P6018 P6024 P6025 P6028 P6033 P6035 P6037 P6038 
+    1     1    11     6    15    22    22    14    20     9    14    10    25    10     7     8    11    11     7    12 </code></pre>
+<p>To account for this lack of independence, we will include the individual identifier as a <strong>random effect</strong> in the MaAsLin3 model. A random effect allows the model to account for subject-specific differences while estimating the associations between our variables of interest and pathway abundance or prevalence.</p>
+<p>Random effects are specified using the syntax <code>1|variable</code>, where <code>variable</code> identifies the grouping factor. In this analysis, we will use the participant identifier:</p>
+<pre><code>formula=&quot; ~ age + sex + antibiotics + (1|participant_id)&quot;</code></pre>
+<div class="callout-purple">
+<span class="callout-icon"><i class="fas fa-star" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p><strong>Note For MaAsLin 3 specifically we also need to add the fixed effect reads to account for differences in sequencing depth between the samples</strong>.</p>
+</div>
+</div>
+</div>
+<div id="running-maaslin-3-with-both-fixed-effects-and-random-effects" class="section level3 hasAnchor">
+<h3>Running MaAsLin 3 with both fixed effects and random effects<a href="visualization-and-finding-functional-significance.html#running-maaslin-3-with-both-fixed-effects-and-random-effects" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Now that we have figured out the formula that we want to use for our model we can now run MaAsLin 3 on our DNA pathway data in a similar manner to what we did in the <strong>module 2 lab</strong></p>
+<pre><code>HMP2_diagnosis &lt;- maaslin3(input_data = MGX_pathway, input_metadata = HMP2_metadata, 
+                           formula = &quot;~ diagnosis + age + sex + antibiotics + reads + (1|participant_id)&quot;, 
+                           output = &quot;Module6/maaslin3_pathway_DNA/&quot;, 
+                           normalization = &quot;TSS&quot;, 
+                           transform = &quot;LOG&quot;
+                           )</code></pre>
+<div class="callout-purple">
+<span class="callout-icon"><i class="fas fa-star" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p><strong>This model will take about 15 minutes to run if you would like to save time you can simple load the data as we saved it into your directory at the start of the tutorial.</strong></p>
+</div>
+</div>
+<p>We can now load the results from our MaAsLin3 analysis and use them to create a <strong>volcano plot</strong>. This plot will examine the relationship between the model coefficients and the adjusted <em>p</em>-values for DNA pathways associated with diagnosis.</p>
+<pre><code>#load in results table
+dna_pathway_res &lt;- read.table(&quot;Module6/maaslin3_pathway_DNA/all_results.tsv&quot;, sep=&quot;\t&quot;, header=T)
+
+##volcano plot for abundance values
+diagnosis_dna_pathway_abundance &lt;- dna_pathway_res %&gt;% 
+  #filter to only the results for the abundance model
+  filter(model==&quot;abundance&quot;) %&gt;% 
+  #only keep models that didn&#39;t report any errors
+  filter(is.na(error)) %&gt;% 
+  #only keep coefficents that are associated with diagnosis
+  filter(metadata==&quot;diagnosis&quot;)
+
+
+diagnosis_dna_pathway_abundance[1:5, c(&quot;value&quot;, &quot;coef&quot;, &quot;qval_individual&quot;, &quot;feature&quot;)]</code></pre>
+<pre><code>  value       coef qval_individual                                      feature
+1    CD  0.9025269     0.006677512               PWY0_1297_SP_of_purine_dns_deg
+2    UC -0.8210926     0.011590329           DAPLYSINESYN_PWY_L_lysine_biosyn_I
+3    UC -0.7258358     0.017441839           PWY_5345_SP_of_L_methionine_biosyn
+4    CD -0.7788738     0.019584636         PWY_7383_anaerobic_energy_metabolism
+5    CD -0.1221061     0.024377110 PWY_7111_pyruvate_fermentation_to_isobutanol</code></pre>
+<p>The <strong>x-axis</strong> will display the model coefficient, indicating the direction and magnitude of the association. Positive coefficients represent higher pathway abundance in the diagnosis group compared with the <code>nonIBD</code> reference group, whereas negative coefficients represent lower pathway abundance. The <strong>y-axis</strong> will display the negative logarithm of the adjusted <em>p</em>-value, <code>-log10(adjusted p-value)</code>, with larger values representing stronger statistical evidence. The <strong>color</strong> will represent whether the association is comparing <code>nonIBD</code> to <code>CD</code> or <code>UC</code>.</p>
+<pre><code>diagnosis_dna_pathway_abundance %&gt;% ggplot(aes(x=coef, y=-log10(pval_individual), color=value)) + geom_point() +
+  theme_bw(base_size=12)</code></pre>
+<p><img alt="image" src="https://github.com/user-attachments/assets/73632458-412b-4524-bf8f-757334f6d328" /></p>
+<p>You can also inspect the results table using the <code>View()</code> function within Rstudio.</p>
+<pre><code>View(dna_pathway_res)</code></pre>
+<p><strong>Try building your own heat maps First, create a volcano plot showing the associations between pathway prevalence and diagnosis. Then, create a second volcano plot showing the associations between pathway abundance or prevalence and one of the control covariates, such as <code>sex</code>, <code>age</code>, or antibiotic use.</strong></p>
+</div>
+</div>
+<div id="metatranscriptomic-analysis-with-maaslin-3" class="section level2 hasAnchor">
+<h2>Metatranscriptomic analysis with MaAsLin 3<a href="visualization-and-finding-functional-significance.html#metatranscriptomic-analysis-with-maaslin-3" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Now that we have covered how to incorporate fixed and random effects into MaAsLin3 models, we will turn our attention to modeling metatranscriptomic data. Specifically, we will examine how MaAsLin3 can be used to analyze metatranscriptomic feature abundance and identify pathways or transcripts whose activity is associated with variables of interest, such as diagnosis.</p>
+<p>Unlike metagenomic data, which describe the genetic potential of a microbial community, metatranscriptomic data provide information about genes and pathways that are actively being transcribed. This allows us to investigate not only which functions are present, but also which functions are being expressed under specific conditions.</p>
+<p>There are two models that we can explore in this analysis. The first simple looks at transcript abundance without consideration for the abundance of the underlying DNA copy number. This allows use to identify transcripts that are highly abundant in one community compared to another but does not allow us to identify whether they are differential <strong>expressed</strong>.</p>
+<div id="unadjusted-mtx-model" class="section level3 hasAnchor">
+<h3>Unadjusted MTX model<a href="visualization-and-finding-functional-significance.html#unadjusted-mtx-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>We can now run the unadjusted model using the metatranscriptomic (MTX) pathway data. We will use the same model formula as before, but apply it to the MTX feature table.</p>
+<p>In this analysis, we will use MaAsLin3’s default settings for normalization and transformation: <strong>total-sum scaling (TSS)</strong> normalization and a <strong>logarithmic (LOG)</strong> transformation. These options are not included explicitly in the function call because they are the default values used by <code>maaslin3()</code> when no alternative settings are specified.</p>
+<p>You can view the available arguments and default settings for the function by running:</p>
+<pre><code>?maaslin3()</code></pre>
+<pre><code>RNA_model &lt;- maaslin3(
+    input_data = MTX_pathways,
+    input_metadata = HMP2_metadata,
+    output = &#39;Module6/maaslin3_pathway_raw_RNA&#39;,
+    formula = &quot;~ diagnosis + age + sex + antibiotics + (1|participant_id)&quot;)</code></pre>
+<div class="callout-purple">
+<span class="callout-icon"><i class="fas fa-star" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p><strong>This model will take about 15 minutes to run if you would like to save time you can simple load the data as we saved it into your directory at the start of the tutorial.</strong></p>
+</div>
+</div>
+<p>Try loading in the results of this model yourself. If you have time, try to create a volcano plot like we did for the MGX pathway results.</p>
+</div>
+<div id="dna-adjusted-mtx-model" class="section level3 hasAnchor">
+<h3>DNA adjusted MTX model<a href="visualization-and-finding-functional-significance.html#dna-adjusted-mtx-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Finally, we will run the differential expression MTX model in MaAsLin 3. We first put the DNA and RNA abundance files into the MaAsLin 3 function preprocess_dna_mtx to total sum scale the abundances of both and apply the proper transformation to the DNA abundances. For each sample in each feature, this function:</p>
+<ol style="list-style-type: decimal">
+<li>Log 2 transforms the DNA abundance if the DNA abundance is &gt;=0.</li>
+<li>Sets the DNA abundance to log2([minimum non-zero relative abundance in the dataset] / 2) if the corresponding RNA abundance is non-zero but the DNA abundance is zero.</li>
+<li>Sets the DNA abundance to NA if both are zero, which excludes the sample when fitting the model for the feature.</li>
+</ol>
+<p>Now, we will switch the input_data to the preprocessed RNA table <code>preprocess_out$dna_table</code> and include the pre-processed DNA as the feature-specific covariate with <code>feature_specific_covariate = preprocess_out$dna_table</code>. We also set the name of the covariate for model fitting with <code>feature_specific_covariate_name = 'DNA'</code> and we specify that we do not want to record the associations with the DNA in the outputs and plots by setting <code>feature_specific_covariate_record = FALSE.</code></p>
+<p><strong>The results are already saved on your instance so we suggest skipping this command and loading the preserved results.</strong></p>
+<pre><code>preprocess_out &lt;- preprocess_dna_mtx(MGX_pathway, MTX_pathways)
+
+RNA_expression_model &lt;- maaslin3(
+    input_data = preprocess_out$rna_table,
+    input_metadata = HMP2_metadata,
+    output = &#39;Module6/maaslin3_pathway_expression_RNA&#39;,
+    formula=&quot;~ diagnosis + age + sex + antibiotics + (1|participant_id)&quot;,
+    feature_specific_covariate = preprocess_out$dna_table,
+    feature_specific_covariate_name = &#39;DNA&#39;,
+    feature_specific_covariate_record = FALSE)</code></pre>
+<div class="callout-purple">
+<span class="callout-icon"><i class="fas fa-star" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p><strong>As with the other models this will run slowly so feel free to use the already downloaded results at the start of this tutorial.</strong></p>
+</div>
+</div>
+<p>The summary plot will be saved in the specified output folder above and should look like below.</p>
+<p><img alt="image" src="https://github.com/user-attachments/assets/51db1383-41b2-43d1-a48c-348a88f50b60" /></p>
+<div class="callout-green">
+<span class="callout-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p>How could we improve our MTX models in the future to be more robust to differences in MTX read depth?</p>
+</div>
+</div>
+<p>For more information on MaAsLin 3 check out its GitHub page:</p>
+<p><a href="https://github.com/biobakery/maaslin3" class="uri">https://github.com/biobakery/maaslin3</a></p>
+</div>
+</div>
+<div id="supervised-learning-with-random-forests-and-caret" class="section level2 hasAnchor">
+<h2>Supervised Learning with Random Forests and <code>caret</code><a href="visualization-and-finding-functional-significance.html#supervised-learning-with-random-forests-and-caret" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In this section, we will introduce <strong>Random Forest</strong> models for classifying samples based on their microbiome features. We will use MGX pathway abundance data from week 0 samples to predict whether each sample belongs to the <code>nonIBD</code> or <code>CD</code> diagnosis group.</p>
+<pre><code>classification_data &lt;- HMP2_metadata %&gt;% filter(week_num==0) %&gt;% filter(diagnosis!=&quot;CD&quot;)
+
+# Remove samples that lack MGX pathway data
+classification_data$Sample &lt;- rownames(classification_data)
+
+classification_data &lt;- classification_data %&gt;% filter(Sample %in% rownames(MGX_pathway))
+table(classification_data$diagnosis)</code></pre>
+<pre><code>nonIBD     CD     UC 
+    23      0     22 </code></pre>
+<div class="callout-green">
+<span class="callout-icon"><i class="fas fa-circle-check" aria-hidden="true"></i></span>
+<div class="callout-content">
+<p>Why might we not want to use the entire dataset to train our model? Should we be concerned about data leakage?</p>
+</div>
+</div>
+<p>We will explore two different data-splitting strategies.</p>
+<p>First, we will randomly divide the data into separate training and test sets one time. The training set will be used to fit the Random Forest model, while the test set will be held out and used to evaluate the model’s performance on previously unseen samples. This approach provides a straightforward estimate of model performance. However, because the result depends on a single random split, the estimated performance may vary depending on which samples are assigned to each set.</p>
+<p>Secondly, we will train and evaluate a second Random Forest model using <em>k</em>-fold cross-validation with the <code>caret</code> package. Cross-validation allows us to assess model performance across multiple training and validation splits, providing a more robust estimate of how well the model may perform on new data.</p>
+<div id="data-splitting" class="section level3 hasAnchor">
+<h3>Data splitting<a href="visualization-and-finding-functional-significance.html#data-splitting" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>We will split the data using the <code>createDataPartition()</code> function from the <code>caret</code> package. This function randomly selects samples for the training set while using the diagnosis groups to maintain similar proportions of <code>nonIBD</code> and <code>CD</code> samples in both the training and test datasets.</p>
+<p>This type of split is called a <strong>stratified split</strong>. Stratification helps ensure that both datasets contain representative samples from each diagnosis group, allowing us to train the model and evaluate its performance more fairly.</p>
+<pre><code># Set a seed so the split can be reproduced
+set.seed(123)
+
+# Create an 70/30 stratified split based on diagnosis
+training_index &lt;- createDataPartition(
+  classification_data$diagnosis,
+  p = 0.70,
+  list = FALSE
+)</code></pre>
+<p>In the above command <code>p</code> represents the proportion of data that should be included in the training dataset.</p>
+<pre><code># Create the training and test sets
+training_data &lt;- classification_data[training_index, ]
+test_data &lt;- classification_data[-training_index, ]
+
+table(training_data$diagnosis)</code></pre>
+<pre><code>nonIBD     CD     UC 
+    17      0     16 </code></pre>
+<pre><code>table(test_data$diagnosis)</code></pre>
+<pre><code>nonIBD     CD     UC 
+     6      0      6 </code></pre>
+<p>We now need to subset our MGX pathway abundance data so that it matches with the training and test metadata we created. We can do this by subsetting the table based on the <code>rownames()</code> of the test and training data.</p>
+<pre><code>MGX_training &lt;- MGX_pathway[rownames(training_data),]
+MGX_test &lt;- MGX_pathway[rownames(test_data),]</code></pre>
+</div>
+<div id="training-the-model" class="section level3 hasAnchor">
+<h3>Training the model<a href="visualization-and-finding-functional-significance.html#training-the-model" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Now that we have divided the data into training and test sets, we can train a <strong>Random Forest</strong> classification model. The model will use the diagnosis labels in the training metadata as the response variable and the metagenomic (MGX) pathway abundances as the predictor variables.</p>
+<p>We will fit the model using the <code>randomForest()</code> function from the <code>randomForest</code> package. Before training the model, we need to ensure that the diagnosis variable is stored as a factor and that any unused factor levels have been removed. This is important because a classification model can only be trained on response classes that are actually represented in the training data.</p>
+<p>We can remove unused levels using <code>droplevels()</code>:</p>
+<pre><code>training_data$diagnosis &lt;- droplevels(training_data$diagnosis)</code></pre>
+<p>Now we can train our model.</p>
+<pre><code>model1 &lt;- randomForest(x = MGX_training, y=training_data$diagnosis,
+                       ntree=100, mtry=128)</code></pre>
+<p>In the model above, <code>x</code> represents the predictor variables—in this case, the MGX pathway abundances. The argument <code>y</code> represents the response variable, which is the diagnosis group for each sample.</p>
+<p>The <code>ntree</code> argument specifies the number of decision trees generated in the Random Forest model. Random Forest models combine the predictions from many individual decision trees to improve classification performance and reduce the influence of any single tree. In practice, <code>ntree</code> is often set between 500 and 1,000 trees, depending on the size and complexity of the dataset. To reduce computational time in this tutorial, we will use <code>ntree = 100</code>.</p>
+<p>The <code>mtry</code> argument is a <strong>hyperparameter</strong> that controls the number of predictor variables randomly considered as candidates at each split in a Random Forest decision tree. Changing <code>mtry</code> can affect both the model’s performance and the level of correlation among the individual trees.</p>
+</div>
+<div id="predicting-on-the-test-set" class="section level3 hasAnchor">
+<h3>Predicting on the test set<a href="visualization-and-finding-functional-significance.html#predicting-on-the-test-set" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>We can now apply our model to the unseen test dataset to see how well our model performs.</p>
+<pre><code>model1_predictions &lt;- predict(model1, MGX_test)</code></pre>
+<pre><code>CSM5MCTZ_P CSM6J2H9_P CSM79HQR_P HSM67VDT_P   HSM67VDT MSM6J2JH_P MSM79H94_P   MSM79HBZ MSM79HD6_P MSM79HF1_P 
+    nonIBD     nonIBD     nonIBD     nonIBD     nonIBD         UC         UC     nonIBD         UC     nonIBD 
+MSM9VZJF_P   PSM6XBW3 
+    nonIBD         UC 
+Levels: nonIBD UC</code></pre>
+<p>You can see that this returns a vector with the sample name and the diagnosis label that the model predicts.</p>
+<p>We can examine the accuracy of our model by looking at its confusion matrix.</p>
+<pre><code>test_data$diagnosis &lt;- droplevels(test_data$diagnosis)
+confusionMatrix(test_data$diagnosis, model1_predictions)</code></pre>
+<pre><code>Confusion Matrix and Statistics
+
+          Reference
+Prediction nonIBD UC
+    nonIBD      3  3
+    UC          5  1
+                                          
+               Accuracy : 0.3333          
+                 95% CI : (0.0992, 0.6511)
+    No Information Rate : 0.6667          
+    P-Value [Acc &gt; NIR] : 0.9961                       </code></pre>
+<p>Overall we can see our model did pretty poorly. This isn’t entirely surprising given the small number of trees we trained our model with along with the small number of samples we are working with.</p>
+<p>We could potentially improve our model by perform feature selection on the training data but this is outside the scope of this tutorial. For more information on randomForest feature selection I would suggest checking out this <a href="https://arxiv.org/pdf/1201.1587">paper</a>, or ask ask your favorite local AI agent.</p>
+</div>
+<div id="training-a-model-with-k-fold-cross-validation-using-caret" class="section level3 hasAnchor">
+<h3>Training a model with K-fold cross validation using <code>caret</code><a href="visualization-and-finding-functional-significance.html#training-a-model-with-k-fold-cross-validation-using-caret" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>To obtain a more robust estimate of model performance, we can train and evaluate the Random Forest model using <em>k</em>-fold cross-validation. In this approach, the training data are divided into <em>k</em> approximately equal-sized subsets, called folds.</p>
+<p>The model is trained on <em>k</em> − 1 folds and evaluated on the remaining fold. This process is repeated <em>k</em> times so that each fold is used as the validation set once. The performance measurements from all folds are then combined to estimate how well the model is likely to perform on new, unseen samples.</p>
+<p>Compared with a single training–test split, <em>k</em>-fold cross-validation reduces the influence of any one random split and provides a more reliable assessment of model performance.</p>
+<pre><code>set.seed(786)
+
+# Define 3-fold cross-validation
+control &lt;- trainControl(
+  method = &quot;cv&quot;,
+  number = 3,
+  classProbs = TRUE,
+  savePredictions = &quot;final&quot;
+)</code></pre>
+<p>In <code>caret</code>, we define the training and resampling strategy using the <code>trainControl()</code> function. In the example above, we set <code>method = "cv"</code> to specify that the model should use <em>k</em>-fold cross-validation.</p>
+<p>The <code>number</code> argument specifies the number of folds. For example, <code>number = 3</code> divides the data into three folds. The model is trained on two folds and evaluated on the remaining fold, and this process is repeated until each fold has been used for validation.</p>
+<p>We also set <code>classProbs = TRUE</code> to save the predicted probability for each classification class. These probabilities indicate how confident the model is that a sample belongs to each diagnosis group. Finally, <code>savePredictions = "final"</code> tells <code>caret</code> to save the final class predictions generated during cross-validation, allowing us to examine the predictions and evaluate model performance after training.</p>
+<pre><code># Bind the previous training and test datasets into a single dataset to be used for k-fold cross validation.
+MGX_full_data &lt;- rbind(MGX_training, MGX_test)
+
+# Drop unused levels
+classification_data$diagnosis &lt;- droplevels(classification_data$diagnosis)
+
+# Here we set caret to train the model without
+fixed_mtry &lt;- 128
+
+rf_grid &lt;- data.frame(
+  mtry = fixed_mtry
+)</code></pre>
+<p>Here, we specify a fixed value for the <code>mtry</code> tuning parameter. By setting <code>fixed_mtry &lt;- 128</code>, we tell <code>caret</code> to use 128 randomly selected predictors at every tree split. We then place this value into a one-row data frame called <code>rf_grid</code>, with the column named <code>mtry</code>.</p>
+<p>Providing a tuning grid with only one value prevents <code>caret</code> from testing multiple <code>mtry</code> values. Cross-validation will therefore estimate the model’s performance while keeping <code>mtry</code> fixed, rather than optimizing this hyperparameter.</p>
+<p>With a larger dataset, we could evaluate several candidate <code>mtry</code> values using cross-validation on the training data. After selecting the value that performs best, we would train the final model using that value and evaluate it on a separate test set that was not used during model training or hyperparameter selection.</p>
+<pre><code>set.seed(128)
+
+rf_cv_model &lt;- train(
+  x = MGX_full_data,
+  y = classification_data$diagnosis,
+  method = &quot;rf&quot;,
+  trControl = control,
+  tuneGrid = rf_grid,
+  ntree = 100
+)
+</code></pre>
+<p>The command above trains a Random Forest model in <code>caret</code> using the cross-validation strategy defined with <code>trainControl()</code>.</p>
+<p>Within the <code>train()</code> function:</p>
+<ul>
+<li><code>x</code> specifies the predictor variables. In this analysis, these are the MGX pathway abundances.</li>
+<li><code>y</code> specifies the response variable, or class labels. Here, the response is the diagnosis of each sample.</li>
+<li><code>method = "rf"</code> specifies that <code>caret</code> should train a Random Forest model using the <code>randomForest</code> package.</li>
+<li><code>trControl = control</code> provides the cross-validation settings defined previously, including the number of folds and the predictions to save.</li>
+<li><code>tuneGrid = rf_grid</code> provides the mtry variable we want each of our training folds to use.</li>
+<li><code>ntree = 100</code> specifies the number of decision trees to grow for each Random Forest model trained during cross-validation.</li>
+</ul>
+<p>We can get some information on the models by just calling the saved <code>rf_cv_model</code> variable.</p>
+<pre><code>rf_cv_model</code></pre>
+<pre><code>Random Forest 
+
+ 45 samples
+254 predictors
+  2 classes: &#39;nonIBD&#39;, &#39;UC&#39; 
+
+No pre-processing
+Resampling: Cross-Validated (3 fold) 
+Summary of sample sizes: 30, 29, 31 
+Resampling results:
+
+  Accuracy   Kappa    
+  0.6478175  0.3004658
+
+Tuning parameter &#39;mtry&#39; was held constant at a value of 128</code></pre>
+<p>Here we can see that across our model we achieved an accuracy of 0.605. This is better than our previous model but still fairly poor and again not surprising given the small dataset we are working with.</p>
+<p>We can extract the predictions from <code>rf_cv_model</code> using the following code:</p>
+<pre><code>cv_predictions &lt;- rf_cv_model$pred
+
+cv_predictions[1:5, 1:5]</code></pre>
+<pre><code>  mtry   pred    obs nonIBD   UC
+1  128     UC     UC   0.24 0.76
+2  128     UC     UC   0.22 0.78
+3  128 nonIBD nonIBD   0.56 0.44
+4  128 nonIBD nonIBD   0.63 0.37
+5  128     UC nonIBD   0.39 0.61</code></pre>
+<p>We can then use the <code>pred</code> column and the <code>obs</code> column to create a confusion matrix like we did previously.</p>
+<pre><code>confusionMatrix(
+  data = cv_predictions$pred,
+  reference = cv_predictions$obs,
+  positive = &quot;UC&quot;
+)</code></pre>
+<pre><code>Confusion Matrix and Statistics
+
+          Reference
+Prediction nonIBD UC
+    nonIBD     17 10
+    UC          6 12
+                                          
+               Accuracy : 0.6444          
+                 95% CI : (0.4878, 0.7813)
+    No Information Rate : 0.5111          
+    P-Value [Acc &gt; NIR] : 0.04975         
+                                          
+                  Kappa : 0.2857          
+                                          
+ Mcnemar&#39;s Test P-Value : 0.45325         
+                                          
+            Sensitivity : 0.5455          
+            Specificity : 0.7391          
+         Pos Pred Value : 0.6667          
+         Neg Pred Value : 0.6296          
+             Prevalence : 0.4889          
+         Detection Rate : 0.2667          
+   Detection Prevalence : 0.4000          
+      Balanced Accuracy : 0.6423          
+                                          
+       &#39;Positive&#39; Class : UC   </code></pre>
+<p>The tutorial and code presented above provide an initial introduction to supervised learning with microbiome data. We covered the basic steps involved in developing and evaluating a classification model, including preparing the data, splitting samples into training and test sets, training a Random Forest model, generating predictions, and assessing model performance using cross-validation and confusion matrices.</p>
+<p>These examples are intended to establish a foundation for applying supervised learning methods to microbiome datasets. In practice, additional considerations may be necessary, including feature preprocessing, class imbalance, hyperparameter tuning, model interpretation, and independent validation using an external dataset. To get more information on these we suggest taking a look at this <a href="https://www.nature.com/articles/s41579-023-00984-1">paper</a>.</p>
+
+</div>
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="assigning-functions.html" class="navigation navigation-prev navigation-unique" aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": false,
+    "twitter": false,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/bioinformaticsdotca/MIC_Ed-2701/blob/main/060-module-6.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>

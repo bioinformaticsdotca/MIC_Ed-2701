@@ -1,14 +1,13 @@
-# Meet Your Faculty
+# Meet your faculty
 
-<!--#### NAME
+#### Robyn Wright
 
-<img src="./img/faculty/MISSINGHEADSHOT.PNG" width="200" alt="Photo of NAME">
+<img src="./img/faculty/robyn-wright.jpg" width="200" alt="Photo of Robyn Wright">
 
->JOB TITLE <br>
-INSTITUTION <br>
-LOCATION
->
-> --- CONTACT INFO, IF PROVIDED
+Robyn Wright is a microbial ecologist working in the lab of Dr. Morgan Langille at Dalhousie University. Her research examines microbial communities in human and ecosystem health, including oral microbiome associations, and she contributes to microbiome analysis tools such as PICRUSt2.
 
-BIO GOES HERE-->
+#### Jacob Nearing
 
+<img src="./img/faculty/jacob-nearing.png" width="200" alt="Photo of Jacob Nearing">
+
+Dr. Jacob Nearing is a postdoctoral fellow at Dalhousie University in Dr. Morgan Langille’s lab and a collaborator with Dr. Curtis Huttenhower at Harvard T.H. Chan School of Public Health. His work develops and applies bioinformatics methods to understand interactions between microbial communities and their hosts.

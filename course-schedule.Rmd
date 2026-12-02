@@ -1,0 +1,5 @@
+# Course dates and schedule
+
+The in-person workshop is scheduled for **January 19–22, 2027**, in Edmonton, Alberta. The daily schedule, room, and venue will be posted when confirmed. A virtual prerequisite session is included; its date and time are also to be announced.
+
+For the latest registration and workshop details, see the [Canadian Bioinformatics Hub listing](https://hub.bioinformatics.ca/en/workshops/cbw/2027-cbwcs-dcc-microbiome-analysis-edmonton-ab-2027).

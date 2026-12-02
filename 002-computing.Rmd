@@ -1,19 +1,9 @@
-<!--
-IF YOUR WORKSHOP DOES NOT INCLUDE COMPUTE:
-- REMOVE "AND COMPUTE SETUP" FROM THE TOP-LEVEL HEADER
-- DELETE THE LAST SECTION (COMPUTE SETUP)
-
-IF YOUR WORKSHOP INCLUDES COMPUTE:
-- AFTER THE WORKSHOP, ADD DATA DOWNLOAD LINKS, AWS MACHINE IMAGE INSTRUCTIONS, ETC.
-- IF IT IS MORE APPROPRIATE, YOU CAN INCLUDE THE DATA DOWNLOAD LINKS IN EACH OF THE MODULES.
--->
-
-# Data and Compute Setup
+# Data and compute setup
 
 #### Course data downloads
-Coming soon!
+
+Course data links will be posted here when the Edmonton files are ready. The datasets and paths used in the 2026 Guelph materials may change for this offering.
 
 #### Compute setup
-Coming soon!
 
-
+Instructions for accessing the 2027 workshop compute environment will be added before the workshop. Do not use old workshop hostnames, credentials, or cloud instance instructions.
