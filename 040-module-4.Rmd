@@ -1,0 +1,9 @@
+# 4 | Metagenomic Assembly and Binning
+
+## Lecture
+
+Edmonton 2027 lecture recording and slides will be added here when the updated materials are ready.
+
+## Lab
+
+Edmonton 2027 practical instructions and datasets will be added here when they are ready.

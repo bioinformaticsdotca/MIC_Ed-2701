@@ -1,0 +1,13 @@
+# 5 | Assigning Functions
+
+## Lecture
+
+Edmonton 2027 lecture recording and slides will be added here when the updated materials are ready.
+
+## Lab
+
+Edmonton 2027 practical instructions and datasets will be added here when they are ready.
+
+## Functional annotation of MAGs using Anvi'o NCBI COGs {#functional-annotation-of-mags-using-anvio-ncbi-cogs}
+
+Edmonton-specific lesson content will be added here after it has been updated and reviewed.
