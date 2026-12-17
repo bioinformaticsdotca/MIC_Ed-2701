@@ -1,3 +1,5 @@
 # Course materials
 
-Lecture recordings, slide decks, practical lessons, datasets, and software instructions for the Edmonton 2027 workshop are being prepared. This page will be updated when those materials are ready.
+Start with [Module 0: Introduction to sequencing data analysis](introduction-to-sequencing-data-analysis.html) for a command-line refresher and a short exercise with practice files.
+
+Additional lecture recordings, slides, practical lessons, datasets and software instructions will be added as they are ready.

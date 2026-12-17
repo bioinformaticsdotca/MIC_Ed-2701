@@ -1,0 +1,70 @@
+# 0 | Introduction to sequencing data analysis {#introduction-to-sequencing-data-analysis}
+
+In this module, you'll navigate a terminal, download and organize practice files, and compare FASTA and FASTQ records. The exercises use two small synthetic files.
+
+Adapted from Robyn Wright's [2025 CBW Beginner Microbiome Analysis lab in Vancouver](https://bioinformaticsdotca.github.io/BMB_2025/module-1-lab-introduction-to-sequencing-data-analysis.html). The [Vancouver lecture and slides](https://bioinformaticsdotca.github.io/BMB_2025/module-1.html) are available as background.
+
+## Open a terminal
+
+If your instructor asks you to use the workshop instance, follow the [Edmonton compute instructions](data-and-compute-setup.html). You can also run this exercise in a local Unix shell, such as Terminal on macOS or Linux, or Windows Subsystem for Linux.
+
+## Create a working directory
+
+```bash
+cd ~
+pwd
+ls
+mkdir -p workspace
+cd workspace
+mkdir module0
+cd module0
+mkdir test_data
+pwd
+```
+
+`pwd` shows where you are and `ls` lists the contents of that directory. Use `cd ..` to go up one directory. If you already have a `module0` directory, use a fresh name so you can keep the exercise files separate.
+
+## Download and move the files
+
+The same practice reads are available in [FASTA](content-files/module-0/practice.fasta) and [FASTQ](content-files/module-0/practice.fastq) format. From your working directory, download both files and move them into `test_data`.
+
+```bash
+curl --fail --location --output practice.fasta https://bioinformaticsdotca.github.io/MIC_Ed-2701/content-files/module-0/practice.fasta
+curl --fail --location --output practice.fastq https://bioinformaticsdotca.github.io/MIC_Ed-2701/content-files/module-0/practice.fastq
+mv practice.fasta practice.fastq test_data/
+ls -lh test_data/
+```
+
+## Compress and extract the files
+
+`gzip` compresses an individual file. `gunzip` restores it. Compare the filenames after each command.
+
+```bash
+gzip test_data/practice.fastq
+ls test_data/
+gunzip test_data/practice.fastq.gz
+ls test_data/
+```
+
+Use `tar` to bundle the entire directory into a compressed archive. List the archive contents, then extract them into a separate directory.
+
+```bash
+tar -czf test_data.tar.gz test_data/
+tar -tzf test_data.tar.gz
+mkdir extracted
+tar -xzf test_data.tar.gz -C extracted
+ls extracted/test_data/
+```
+
+## Compare FASTA and FASTQ
+
+```bash
+cat test_data/practice.fasta
+cat test_data/practice.fastq
+grep -c '^>' test_data/practice.fasta
+wc -l < test_data/practice.fastq
+```
+
+A FASTA record starts with a `>` header. Its sequence can span multiple lines, so count headers to count records. Each FASTQ record in this exercise has four lines. It starts with an `@` header, followed by the sequence, a `+` separator and one quality character per base.
+
+**Check your work.** The FASTA file has two headers. The FASTQ file has eight lines for the same two reads. Each FASTQ quality string has ten characters, one for each base.

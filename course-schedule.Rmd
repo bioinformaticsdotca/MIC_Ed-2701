@@ -10,6 +10,8 @@
 
 This preliminary schedule uses **Alberta Time (ABT, UTC−6)**. Wednesday, January 20 is a morning-only session.
 
+The workshop opens on Tuesday with [Module 0: Introduction to sequencing data analysis](introduction-to-sequencing-data-analysis.html).
+
 ```{r workshop-schedule, echo=FALSE, results='asis'}
 schedule <- read.csv("schedule.csv", colClasses = "character")
 

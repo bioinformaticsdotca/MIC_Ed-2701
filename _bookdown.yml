@@ -11,6 +11,7 @@ rmd_files:
   - 007-Carpentries-UNIX.Rmd
   - 008-Carpentries-Conda.Rmd
   - 009-Carpentries-R.Rmd
+  - 010-module-0.Rmd
   - 010-module-1.Rmd
   - 020-module-2.Rmd
   - 030-module-3.Rmd
