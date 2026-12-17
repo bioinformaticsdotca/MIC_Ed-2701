@@ -1,5 +1,30 @@
 # Course dates and schedule
 
-The in-person workshop is scheduled for **January 19–22, 2027**, in Edmonton, Alberta. The daily schedule, room, and venue will be posted when confirmed. A virtual prerequisite session is included; its date and time are also to be announced.
+## Optional virtual pre-session {#virtual-pre-session}
 
-For the latest registration and workshop details, see the [Canadian Bioinformatics Hub listing](https://hub.bioinformatics.ca/en/workshops/cbw/2027-cbwcs-dcc-microbiome-analysis-edmonton-ab-2027).
+**Friday, January 15, 2027, 9 a.m.–3 p.m. Alberta Time (10 a.m.–4 p.m. Eastern Time).** This session covers UNIX, Conda and R. We will share the Zoom link separately.
+
+## In-person workshop {#in-person-schedule}
+
+**January 19–22, 2027** · University of Alberta, Biological Sciences Building, room G-217. See the [workshop logistics page](https://bioinformaticsdotca.github.io/travel_logistics/edmonton/MIC_Ed-2701) for directions and accommodation.
+
+This preliminary schedule uses **Alberta Time (ABT, UTC−6)**. Wednesday, January 20 is a morning-only session.
+
+```{r workshop-schedule, echo=FALSE, results='asis'}
+schedule <- read.csv("schedule.csv", colClasses = "character")
+
+for (workshop_date in unique(schedule$date)) {
+  day <- schedule[schedule$date == workshop_date, ]
+  label <- format(as.Date(workshop_date), "%A, %B %d")
+  cat("\n\n### ", label, " {#schedule-", workshop_date, "}\n\n", sep = "")
+
+  sessions <- data.frame(
+    Time = paste0(day$start_abt, "–", day$end_abt),
+    Activity = day$activity
+  )
+  print(knitr::kable(sessions, col.names = c("Time (ABT)", "Activity"), align = "ll"))
+  cat("\n\n")
+}
+```
+
+See the [Canadian Bioinformatics Hub listing](https://hub.bioinformatics.ca/en/workshops/cbw/2027-cbwcs-dcc-microbiome-analysis-edmonton-ab-2027) for registration and workshop details.

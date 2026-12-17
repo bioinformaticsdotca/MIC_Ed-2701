@@ -1,0 +1,25 @@
+date,start_abt,end_abt,activity
+2027-01-19,08:30,09:30,Module 0 · Introduction to sequencing data analysis (lecture)
+2027-01-19,09:30,10:00,Break
+2027-01-19,10:00,12:00,Module 0 · Introduction to sequencing data analysis (lab)
+2027-01-19,12:00,13:00,Lunch break
+2027-01-19,13:00,14:00,Module 1 · Marker gene profiling (lecture)
+2027-01-19,14:00,14:30,Break
+2027-01-19,14:30,16:30,Module 1 · Marker gene profiling (lab)
+2027-01-20,08:00,09:00,"Module 2 · Microbiome ecology, statistics, and visualization (lecture)"
+2027-01-20,09:00,09:30,Break
+2027-01-20,09:30,11:30,"Module 2 · Microbiome ecology, statistics, and visualization (lab)"
+2027-01-21,08:00,09:00,Module 3 · Introduction to metagenomics and read-based profiling (lecture)
+2027-01-21,09:00,09:30,Break
+2027-01-21,09:30,11:30,Module 3 · Introduction to metagenomics and read-based profiling (lab)
+2027-01-21,11:30,12:30,Lunch break
+2027-01-21,12:30,13:30,Module 4 · Metagenomic assembly and binning (lecture)
+2027-01-21,13:30,14:00,Break
+2027-01-21,14:00,16:30,Module 4 · Metagenomic assembly and binning (lab)
+2027-01-22,08:00,09:00,Module 5 · Assigning functions (lecture)
+2027-01-22,09:00,09:30,Break
+2027-01-22,09:30,11:30,Module 5 · Assigning functions (lab)
+2027-01-22,11:30,12:30,Lunch break
+2027-01-22,12:30,13:30,Module 6 · Visualization and finding functional significance (lecture)
+2027-01-22,13:30,14:00,Break
+2027-01-22,14:00,16:00,Module 6 · Visualization and finding functional significance (lab)

@@ -33,13 +33,13 @@ Participants will gain practical experience to:
 
 ## Prerequisites and computing requirements
 
-Experience with UNIX and R or Python is expected. A virtual pre-session covering these prerequisites is included; its date and time have not yet been announced. Participants should complete the pre-workshop tasks and readings before the workshop.
+Experience with UNIX and R or Python is expected. The [optional virtual pre-session](course-dates-and-schedule.html#virtual-pre-session) covers UNIX, Conda and R on January 15. Participants should complete the pre-workshop tasks and readings before the workshop.
 
 Bring a laptop with a recent version of Windows, macOS, or Linux, at least a 2.4 GHz CPU, 8 GB RAM, 100 GB free disk space, and a screen resolution of at least 1024 × 768.
 
 ## Dates and schedule
 
-The workshop runs January 19–22, 2027. The detailed daily schedule and venue information are not yet available.
+The in-person workshop runs January 19–22, 2027, in room G-217 of the Biological Sciences Building at the University of Alberta. See the [course schedule](course-dates-and-schedule.html) and the [workshop logistics page](https://bioinformaticsdotca.github.io/travel_logistics/edmonton/MIC_Ed-2701).
 
 ## Class photo
 
