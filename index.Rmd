@@ -33,7 +33,7 @@ Participants will gain practical experience to:
 
 ## Prerequisites and computing requirements
 
-Experience with UNIX and R or Python is expected. The [optional virtual pre-session](course-dates-and-schedule.html#virtual-pre-session) covers UNIX, Conda and R on January 15. Participants should complete the pre-workshop tasks and readings before the workshop.
+Experience with UNIX and R or Python is expected. The [optional virtual pre-workshop](course-dates-and-schedule.html#virtual-pre-session) takes place January 14 and 15 and covers UNIX, Conda and R. Participants should complete the pre-workshop tasks and readings before the workshop.
 
 Bring a laptop with a recent version of Windows, macOS, or Linux, at least a 2.4 GHz CPU, 8 GB RAM, 100 GB free disk space, and a screen resolution of at least 1024 × 768.
 

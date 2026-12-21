@@ -1,8 +1,38 @@
 # Course dates and schedule
 
-## Optional virtual pre-session {#virtual-pre-session}
+## Optional virtual pre-workshop {#virtual-pre-session}
 
-**Friday, January 15, 2027, 9 a.m.–3 p.m. Alberta Time (10 a.m.–4 p.m. Eastern Time).** This session covers UNIX, Conda and R. We will share the Zoom link separately.
+The pre-workshop takes place online over two days. Times below are in Alberta time (MST). We will share the Zoom link separately.
+
+### Thursday, January 14, 2027 — Zhibin Lu
+
+| Start time (MST) | Activity |
+|:---|:---|
+| 9:00 a.m. | Welcome and introduction |
+| 9:10 a.m. | Logging into AWS |
+| 10:10 a.m. | Short break |
+| 10:15 a.m. | Introduction to the UNIX command line |
+| 10:35 a.m. | File manipulation |
+| 11:05 a.m. | Lunch break |
+| 12:05 p.m. | Searching and sorting through files |
+| 1:00 p.m. | Short break |
+| 1:05 p.m. | Shell scripts |
+| 3:30 p.m. | Finish |
+
+### Friday, January 15, 2027 — Quang Trinh
+
+| Start time (MST) | Activity |
+|:---|:---|
+| 9:00 a.m. | Welcome back and questions |
+| 9:10 a.m. | Conda |
+| 10:10 a.m. | Short break |
+| 10:15 a.m. | Introduction to R and RStudio |
+| 11:15 a.m. | Lunch break |
+| 12:15 p.m. | Seeking help |
+| 12:35 p.m. | Data structures and data frames |
+| 1:00 p.m. | Short break |
+| 1:05 p.m. | Visualization and writing output |
+| 3:30 p.m. | Finish |
 
 ## In-person workshop {#in-person-schedule}
 
